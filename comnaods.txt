@@ -4,3 +4,13 @@
 3 - 
 
 *** Comandos para iniciar o projeto ***
+
+*** Comandos para rodar o projeto ***
+1 - npx expo start
+
+*** Limpar Terminal ***
+1- clear
+
+
+*** Arrumar Web Expo ***
+1 - npx expo install react-dom react-native-web @expo/metro-runtime
